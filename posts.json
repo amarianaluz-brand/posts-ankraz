@@ -1,0 +1,132 @@
+{
+ "atualizado": "2026-12-28",
+ "perfil": {
+  "usuario": "ankrazconstrutora",
+  "nome": "Ankraz",
+  "categoria": "",
+  "posts": "0",
+  "seguidores": "0",
+  "seguindo": "0",
+  "bio": [
+   "Aqui você ancora o futuro da sua família.",
+   "Um padrão Ankraz para cada fase da sua vida.",
+   "📍DF e Entorno"
+  ],
+  "link": "",
+  "destaques": [],
+  "avatar": "artes/perfil/avatar.jpg?v=202612281251"
+ },
+ "destaques": [],
+ "posts": [
+  {
+   "id": "post-1",
+   "titulo": "Como nasce a Ankraz",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Toda construção começa antes da obra. A nossa também.\n\nA história da Ankraz começa em 1999, do lado do crédito habitacional. Foram anos acompanhando de perto famílias de todas as faixas de renda na hora de financiar a casa, e vendo o que mais pesa nessa decisão: a certeza de receber o que foi combinado.\n\nDessa experiência nasceu a vontade de ir para o outro lado da mesa. Hoje, o que aprendemos sobre financiamento virou método de incorporação: estudar a área, fechar a conta no detalhe e controlar a obra do terreno à chave.\n\nO nome vem do grego ankyra, a âncora. Na obra, ancoragem é o que prende a estrutura ao chão. Na vida, é o ponto fixo de quem compra um imóvel, em qualquer fase.\n\nSomos uma empresa de família, com três gerações olhando para o mesmo horizonte.\n\nSeja bem-vindo. Aqui você ancora o futuro da sua família.\n\n#Ankraz #IncorporadoraAnkraz #Brasilia #EntornoDF #MercadoImobiliarioDF #Incorporacao",
+   "historico": [],
+   "slides": [
+    "artes/post-1/01.jpg?v=202612281251",
+    "artes/post-1/02.jpg?v=202612281251",
+    "artes/post-1/03.jpg?v=202612281251",
+    "artes/post-1/04.jpg?v=202612281251",
+    "artes/post-1/05.jpg?v=202612281251",
+    "artes/post-1/06.jpg?v=202612281251",
+    "artes/post-1/07.jpg?v=202612281251"
+   ],
+   "capa": "artes/post-1/capa.jpg?v=202612281251"
+  },
+  {
+   "id": "post-2",
+   "titulo": "Assinatura",
+   "tipo": "foto",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Aqui você ancora o futuro da sua família.\n\nÉ a nossa assinatura e também o nosso jeito de trabalhar. Seja o primeiro apartamento, a casa maior ou o imóvel que vai ficar para os filhos, toda decisão de moradia precisa de chão firme para planejar o que vem depois. A Ankraz existe para ser esse ponto fixo.\n\nChão firme com horizonte. Isso é Ankraz.\n\n#Ankraz #IncorporadoraAnkraz #Brasilia #MercadoImobiliarioDF",
+   "historico": [],
+   "slides": [
+    "artes/post-2/01.jpg?v=202612281251"
+   ],
+   "capa": "artes/post-2/capa.jpg?v=202612281251"
+  },
+  {
+   "id": "post-3",
+   "titulo": "Seis letras",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Cada letra do nosso nome é um compromisso.\n\nA de Avanço: seguir em frente, com os pés no chão.\nN de Nível: o investimento que nivela por cima.\nK de Know-How: desde 1999 no mercado da habitação.\nR de Responsabilidade: prazo, medida e palavra cumpridos.\nA de Alicerce: o que ninguém vê e sustenta tudo.\nZ de Zelo: cuidar depois da chave.\n\nDo alicerce ao cuidado depois da entrega, o nome Ankraz resume o jeito de trabalhar da empresa.\n\nQual dessas seis palavras mais pesa para você na hora de escolher um imóvel? Conte nos comentários.\n\n#Ankraz #IncorporadoraAnkraz #Branding #ConstrucaoCivil #Brasilia",
+   "historico": [],
+   "slides": [
+    "artes/post-3/01.jpg?v=202612281251",
+    "artes/post-3/02.jpg?v=202612281251",
+    "artes/post-3/03.jpg?v=202612281251",
+    "artes/post-3/04.jpg?v=202612281251",
+    "artes/post-3/05.jpg?v=202612281251",
+    "artes/post-3/06.jpg?v=202612281251",
+    "artes/post-3/07.jpg?v=202612281251",
+    "artes/post-3/08.jpg?v=202612281251"
+   ],
+   "capa": "artes/post-3/capa.jpg?v=202612281251"
+  },
+  {
+   "id": "post-4",
+   "titulo": "Manifesto",
+   "tipo": "foto",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Toda moradia pode ser bem pensada, bem construída e bem entregue.\n\nDo primeiro apartamento à casa de alto padrão. É para provar isso que a Ankraz existe.\n\nAcreditamos que o que transforma um imóvel em moradia de qualidade é gestão: planta estudada, conta fechada antes de começar e obra acompanhada de perto. Em qualquer faixa, o mesmo cuidado.\n\nUm padrão Ankraz para cada fase da vida.\n\n#Ankraz #IncorporadoraAnkraz #HabitacaoDeQualidade #Brasilia #ConstrucaoCivil",
+   "historico": [],
+   "slides": [
+    "artes/post-4/01.jpg?v=202612281251"
+   ],
+   "capa": "artes/post-4/capa.jpg?v=202612281251"
+  },
+  {
+   "id": "post-5",
+   "titulo": "Como construímos",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "A qualidade começa antes do primeiro tijolo.\n\nO acabamento que o morador vê é consequência de uma conta que ele não vê. Por isso o nosso método tem quatro etapas, com o mesmo controle em todas:\n\n01. Conta certa antes do terreno. Só vira projeto o que fecha a conta.\n02. Projeto bem pensado. Planta que aproveita cada metro.\n03. Obra com controle. Construtoras parceiras sob um mesmo padrão.\n04. Entrega e zelo. A relação não termina na chave.\n\nDo terreno à chave: é assim que cada imóvel ganha o padrão Ankraz.\n\nSiga @ankrazconstrutora para acompanhar cada etapa.\n\n#Ankraz #IncorporadoraAnkraz #ConstrucaoCivil #Incorporacao #Brasilia #EntornoDF",
+   "historico": [],
+   "slides": [
+    "artes/post-5/01.jpg?v=202612281251",
+    "artes/post-5/02.jpg?v=202612281251",
+    "artes/post-5/03.jpg?v=202612281251",
+    "artes/post-5/04.jpg?v=202612281251",
+    "artes/post-5/05.jpg?v=202612281251",
+    "artes/post-5/06.jpg?v=202612281251"
+   ],
+   "capa": "artes/post-5/capa.jpg?v=202612281251"
+  },
+  {
+   "id": "post-6",
+   "titulo": "Três linhas, um padrão",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Um padrão Ankraz para cada fase da vida.\n\nAnkraz Conquista: o primeiro imóvel. Apartamentos pensados para as faixas 1 e 2 do Minha Casa, Minha Vida, com alguém explicando cada passo, da simulação à assinatura.\n\nAnkraz Horizonte: crescer e investir. Apartamentos e casas de médio padrão, para quem quer mais espaço e para quem compra para alugar. Inclui as faixas 3 e 4 do programa.\n\nAnkraz Legado: feito para ficar. Casas, edifícios e espaços comerciais de alto padrão, com o cuidado de quem constrói pensando nas próximas gerações.\n\nE para construtoras, donos de terreno e investidores: cada um entra com o que faz melhor, e a Ankraz cuida da viabilidade, do processo e do padrão.\n\nConte para a gente o que você procura. O link está na bio.\n\nCondições de financiamento e de subsídio dependem das regras vigentes do programa e da análise de crédito do agente financeiro.\n\n#Ankraz #AnkrazConquista #AnkrazHorizonte #AnkrazLegado #MinhaCasaMinhaVida #AltoPadrao #Brasilia",
+   "historico": [],
+   "slides": [
+    "artes/post-6/01.jpg?v=202612281251",
+    "artes/post-6/02.jpg?v=202612281251",
+    "artes/post-6/03.jpg?v=202612281251",
+    "artes/post-6/04.jpg?v=202612281251",
+    "artes/post-6/05.jpg?v=202612281251",
+    "artes/post-6/06.jpg?v=202612281251"
+   ],
+   "capa": "artes/post-6/capa.jpg?v=202612281251"
+  }
+ ],
+ "standby": [],
+ "no_ar": [],
+ "respostas": []
+}
